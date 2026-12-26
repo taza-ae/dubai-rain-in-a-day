@@ -1,8 +1,8 @@
 {
   "name": "dubai-rain-in-a-day",
-  "title": "How much of Dubai’s rain falls in a day?",
-  "description": "At Dubai’s coastal grid point, the three wettest days together accounted for a median 54.55% of annual rainfall over 85 complete years.",
-  "version": "1.0.0",
+  "title": "Did Dubai’s rain fall in one spell?",
+  "description": "At the coastal grid point in 2024 the three wettest dates accounted for 85.82% of the year, but the wettest three consecutive dates accounted for 46.36%.",
+  "version": "1.1.0",
   "homepage": "https://github.com/taza-ae/dubai-rain-in-a-day",
   "keywords": [
     "Dubai",

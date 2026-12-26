@@ -1,0 +1,32 @@
+{
+  "title": "Did Dubai’s rain fall in one spell?",
+  "description": "<p><strong>At the coastal grid point in 2024 the three wettest dates accounted for 85.82% of the year, but the wettest three consecutive dates accounted for 46.36%.</strong></p><p>At Dubai’s coastal grid point, the three wettest days together accounted for a median 54.55% of annual rainfall over 85 complete years. On 16 April 2024 the coastal estimate reached 121.8 mm, or 44.5% of the year’s 273.7 mm. The top three days accounted for 85.82% that year. In 2025 the single wettest day took a larger share, 67.09%, despite a much smaller volume.</p><p>For each of four ERA5 points and each complete Dubai calendar year rank the local days by total precipitation. Divide the largest one, three and seven daily sums by the annual total. The selected days can be far apart. Ties use the earliest date. Exclude partial 1940 and 2026. The headline uses the median of the 85 annual fractions at coast (25.25° N, 55.25° E), giving every year equal weight.</p><p>ERA5 is a grid estimate. A coastal cell includes sea, and a local gauge can record a different total. A high fraction in a dry year can reflect a small denominator. These statistics do not estimate flood risk.</p><p>This edition includes 340 core rows, 2 supplementary tables, an interactive calculator, printable graphics and a reproducible notebook.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-rain-in-a-day/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-rain-in-a-day\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-rain-in-a-day\">Full research and method</a></p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source: Copernicus Climate Change Service · ERA5 via Open-Meteo. Code: MIT. Data: CC BY 4.0. See NOTICE.md for each source and reuse terms.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "ERA5",
+    "weather",
+    "rainfall",
+    "climate",
+    "open data",
+    "data journalism"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-rain-in-a-day",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-rain-in-a-day/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

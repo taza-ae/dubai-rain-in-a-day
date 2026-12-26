@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="525" viewBox="0 0 1000 525" role="img" aria-labelledby="title desc">
+<title id="title">Three dates in three months took 86% of the rain</title><desc id="desc">The wettest three consecutive days accounted for 46%. Both bars use the same annual total.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0.00" y="0.00" width="1000.00" height="525.00" fill="#fcfbf7"/>
+<rect x="40.00" y="27.00" width="24.00" height="5.00" fill="#ba451d"/>
+<text x="76.00" y="35.00" font-size="17" fill="#006b68" font-weight="700" text-anchor="start">DUBAI   /   COASTAL GRID POINT     •     2024</text>
+<text x="40.00" y="83.00" font-size="35" fill="#142e3a" font-weight="700" text-anchor="start">Three dates in three months took 86% of the rain</text>
+<text x="40.00" y="118.00" font-size="21" fill="#506873" font-weight="400" text-anchor="start">The wettest three consecutive days accounted for 46%. Both bars use the same annual total.</text>
+<text x="40.00" y="185.00" font-size="23" fill="#142e3a" font-weight="700" text-anchor="start">Three wettest dates</text>
+<text x="960.00" y="185.00" font-size="22" fill="#006b68" font-weight="700" text-anchor="end">234.9 mm   /   85.82%</text>
+<rect x="40.00" y="202.00" width="920.00" height="45.00" fill="#e3e9e9"/>
+<rect x="40.00" y="202.00" width="91.76" height="45.00" fill="#006b68"/>
+<rect x="131.76" y="202.00" width="288.40" height="45.00" fill="#35998f"/>
+<rect x="420.17" y="202.00" width="409.41" height="45.00" fill="#ba451d"/>
+<text x="40.00" y="279.00" font-size="19" fill="#142e3a" font-weight="400" text-anchor="start">12 Feb   27.3 mm       +       9 Mar   85.8 mm       +       16 Apr   121.8 mm</text>
+<text x="40.00" y="332.00" font-size="23" fill="#142e3a" font-weight="700" text-anchor="start">Wettest three-day stretch</text>
+<text x="960.00" y="332.00" font-size="22" fill="#006b68" font-weight="700" text-anchor="end">126.9 mm   /   46.36%</text>
+<rect x="40.00" y="349.00" width="920.00" height="45.00" fill="#e3e9e9"/>
+<rect x="40.00" y="349.00" width="1.34" height="45.00" fill="#006b68"/>
+<rect x="41.34" y="349.00" width="409.41" height="45.00" fill="#ba451d"/>
+<rect x="450.76" y="349.00" width="15.80" height="45.00" fill="#35998f"/>
+<text x="40.00" y="426.00" font-size="19" fill="#142e3a" font-weight="400" text-anchor="start">15 Apr   0.4 mm       +       16 Apr   121.8 mm       +       17 Apr   4.7 mm</text>
+<rect x="40.00" y="441.00" width="14.00" height="14.00" fill="#ba451d"/>
+<text x="62.00" y="454.00" font-size="18" fill="#142e3a" font-weight="400" text-anchor="start">16 April</text>
+<rect x="178.00" y="441.00" width="14.00" height="14.00" fill="#e3e9e9"/>
+<text x="200.00" y="454.00" font-size="18" fill="#142e3a" font-weight="400" text-anchor="start">Rest of the year</text>
+<text x="960.00" y="454.00" font-size="19" fill="#142e3a" font-weight="700" text-anchor="end">Annual total   273.7 mm</text>
+<rect x="40.00" y="473.00" width="920.00" height="1.00" fill="#ccdadc"/>
+<text x="40.00" y="505.00" font-size="16" fill="#506873" font-weight="400" text-anchor="start">Taza  /  Modified Copernicus Climate Change Service information 2026 · ERA5 via Open-Meteo</text>
+<text x="960.00" y="505.00" font-size="18" fill="#006b68" font-weight="700" text-anchor="end">taza.ae</text>
+</g></svg>

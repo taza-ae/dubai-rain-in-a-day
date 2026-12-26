@@ -8,6 +8,6 @@ The analysis, charts, illustrations and text by [Taza](https://taza.ae/) are ava
 
 Suggested credit
 
-> Taza (https://taza.ae), How much of Dubai’s rain falls in a day?, v1.0.0. Source data: Copernicus Climate Change Service · ERA5 via Open-Meteo.
+> Taza (https://taza.ae), Did Dubai’s rain fall in one spell?, v1.1.0. Source data: Copernicus Climate Change Service · ERA5 via Open-Meteo.
 
-The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](README.md#method) and implemented in [build.py](build.py).
+The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](METHOD.md) and implemented in [build.py](build.py).
