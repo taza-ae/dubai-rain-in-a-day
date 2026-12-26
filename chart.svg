@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-labelledby="title desc"><title id="title">How much rain fell on 16 April?</title><desc id="desc">Share of 2024 precipitation at four Dubai grid points, %. Coast 44.5, Coast West 49.26, Inland 42.46, Suburbs 45.33. ERA5 estimates for Dubai calendar days. Local gauges can differ.</desc>
+<rect width="1280" height="800" fill="#F5F9FA"/>
+<text x="55" y="66" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="700" fill="#077568">TAZA   /   RAINFALL</text>
+<text x="1220" y="66" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="700" fill="#10284C">T A Z A . A E</text>
+<text x="55" y="137" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="51" font-weight="700" fill="#10284C">How much rain fell on 16 April?</text>
+<text x="55" y="189" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="400" fill="#10284C">Share of 2024 precipitation at four Dubai grid points, %</text>
+<text x="55" y="283.0" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">Coast</text>
+<rect x="435" y="261.0" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="261.0" width="616.1" height="26" rx="5" fill="#077568"/>
+<text x="1220" y="284.0" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">44.5</text>
+<text x="55" y="387.0" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">Coast West</text>
+<rect x="435" y="365.0" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="365.0" width="682.0" height="26" rx="5" fill="#B64216"/>
+<text x="1220" y="388.0" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">49.26</text>
+<text x="55" y="491.0" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">Inland</text>
+<rect x="435" y="469.0" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="469.0" width="587.85" height="26" rx="5" fill="#077568"/>
+<text x="1220" y="492.0" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">42.46</text>
+<text x="55" y="595.0" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="500" fill="#10284C">Suburbs</text>
+<rect x="435" y="573.0" width="682" height="26" rx="5" fill="#E0EBEF"/>
+<rect x="435" y="573.0" width="627.59" height="26" rx="5" fill="#077568"/>
+<text x="1220" y="596.0" text-anchor="end" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="700" fill="#10284C">45.33</text>
+<text x="55" y="687" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="400" fill="#10284C">ERA5 estimates for Dubai calendar days. Local gauges can differ.</text>
+<path d="M55 716H1220" stroke="#B2C6CB" stroke-width="2"/>
+<text x="55" y="762" text-anchor="start" font-family="Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#077568">Taza  /  taza.ae     •     Copernicus Climate Change Service · ERA5 via Open-Meteo</text>
+</svg>

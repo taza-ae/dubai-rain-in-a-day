@@ -1,0 +1,121 @@
+{
+  "name": "dubai-rain-in-a-day",
+  "title": "How much of Dubai’s rain falls in a day?",
+  "description": "At Dubai’s coastal grid point, the three wettest days together accounted for a median 54.55% of annual rainfall over 85 complete years.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/taza-ae/dubai-rain-in-a-day",
+  "keywords": [
+    "Dubai",
+    "ERA5",
+    "weather",
+    "rainfall",
+    "climate"
+  ],
+  "contributors": [
+    {
+      "title": "Taza",
+      "path": "https://taza.ae/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "dubai-climate",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-climate/f977508e8b3fce16d9433938e0bd4a431b3c3958/data/daily.csv.gz"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dubai-rain-in-a-day",
+      "path": "data.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "licenses": [
+        {
+          "title": "CC BY 4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "hash": "sha256:4637e2df3e24350b81a4a36c192576f19cfa4ef4b18e2bdf288dd635710150c3",
+      "schema": {
+        "fields": [
+          {
+            "name": "point",
+            "type": "string",
+            "description": "ERA5 point ID",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "rain_mm",
+            "type": "number",
+            "description": "Total precipitation, mm",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "peak_date",
+            "type": "string",
+            "description": "First date with maximum daily total",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "peak_mm",
+            "type": "number",
+            "description": "Largest day, mm",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "one_day_pct",
+            "type": "number",
+            "description": "Largest day as % of year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "three_days_pct",
+            "type": "number",
+            "description": "Largest three days as % of year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "seven_days_pct",
+            "type": "number",
+            "description": "Largest seven days as % of year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "days_at_least_1mm",
+            "type": "integer",
+            "description": "Days with at least 1 mm",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

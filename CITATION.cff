@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this release and credit the original data providers listed in NOTICE.md."
+type: software
+title: "How much of Dubai’s rain falls in a day?"
+abstract: "At Dubai’s coastal grid point, the three wettest days together accounted for a median 54.55% of annual rainfall over 85 complete years. ERA5 is a grid estimate. A coastal cell includes sea, and a local gauge can record a different total. A high fraction in a dry year can reflect a small denominator. These statistics do not estimate flood risk. Reproducible tables and a standalone chart by Taza. The MIT licence covers code. See NOTICE.md for the separate terms for data and artwork."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-rain-in-a-day"
+url: "https://github.com/taza-ae/dubai-rain-in-a-day"
+license: MIT
+keywords: ["Dubai", "ERA5", "weather", "rainfall", "climate"]

@@ -1,0 +1,9 @@
+[
+  {
+    "repository": "https://github.com/taza-ae/dubai-climate",
+    "revision": "f977508e8b3fce16d9433938e0bd4a431b3c3958",
+    "path": "data/daily.csv.gz",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-climate/f977508e8b3fce16d9433938e0bd4a431b3c3958/data/daily.csv.gz",
+    "sha256": "6c1967eb6d5354f626caaee668c3160c17d22f97eb6ca0e5b0126e262c7b3787"
+  }
+]
