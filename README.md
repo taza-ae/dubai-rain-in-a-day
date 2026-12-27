@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rain-in-a-day&utm_content=cover"><img src="cover.jpg" alt="At the coastal grid point in 2024 the three wettest dates accounted for 85.82% of the year, but the wettest three consecutive dates accounted for 46.36%." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-rain-in-a-day/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rain-in-a-day&utm_content=cover"><img src="cover.jpg" alt="At the coastal grid point in 2024 the three wettest dates accounted for 85.82% of the year, but the wettest three consecutive dates accounted for 46.36%." width="100%"></a></p>
 
 # Did Dubai’s rain fall in one spell?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669070.svg)](https://doi.org/10.5281/zenodo.25669070) &nbsp; **1941 – 2025** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669070.svg)](https://doi.org/10.5281/zenodo.25669070) &nbsp; **1941 – 2025** · [Read the study on Taza](https://taza.ae/research/studies/dubai-rain-in-a-day/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rain-in-a-day/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rain-in-a-day) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
