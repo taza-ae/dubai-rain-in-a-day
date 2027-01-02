@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669070.svg)](https://doi.org/10.5281/zenodo.25669070) &nbsp; **1941 – 2025** · [Read the study on Taza](https://taza.ae/research/studies/dubai-rain-in-a-day/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-rain-in-a-day/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rain-in-a-day) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-rain-in-a-day/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rain-in-a-day) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 **The rain at Dubai’s coastal grid point on 16 April 2024 exceeded the entire annual total in 65 of the 85 years in this study.** The ERA5 estimate for that Tuesday was 121.8 mm. Even so, the day accounted for less than half the rain that fell there in 2024.
 
@@ -133,12 +133,13 @@ Taza’s published analysis and artwork use [CC BY 4.0](https://creativecommons.
 
 Suggested source line
 
-> [Taza](https://taza.ae/), [Did Dubai’s rain fall in one spell?](https://doi.org/10.5281/zenodo.25669070), 1941 – 2025. Data from Copernicus Climate Change Service · ERA5 via Open-Meteo.
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-rain-in-a-day/), [Did Dubai’s rain fall in one spell?](https://doi.org/10.5281/zenodo.25669070), 1941 – 2025. Data from Copernicus Climate Change Service · ERA5 via Open-Meteo.
 
 To embed the graphic with a source link, paste this into your page or host [the HTML file](embed.html).
 
 ```html
-<iframe src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-rain-in-a-day/embed.html" title="How much of Dubai’s rain falls in a day?" width="100%" height="680" style="border:0" loading="lazy"></iframe>
+<iframe src="https://taza.ae/research/desk/dubai-rain-in-a-day/embed.html" title="How much of Dubai’s rain falls in a day?" width="100%" height="680" style="border:0" loading="lazy" referrerpolicy="no-referrer"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-rain-in-a-day/">Taza Research (taza.ae)</a> · Did Dubai’s rain fall in one spell?<br>Data from Copernicus Climate Change Service · ERA5 via Open-Meteo.</p>
 ```
 
 ## For data users
@@ -152,7 +153,8 @@ from urllib.request import urlopen
 study = json.load(urlopen("https://raw.githubusercontent.com/taza-ae/dubai-rain-in-a-day/main/story.json"))
 rows = json.load(urlopen(study["json"]))
 assert len(rows) == study["rows"]
-print(study["credit"], study["limitations"], rows[0])
+print(study["credit"], "https://taza.ae/research/studies/dubai-rain-in-a-day/")
+print(study["limitations"], rows[0])
 ```
 
 ## About Taza
